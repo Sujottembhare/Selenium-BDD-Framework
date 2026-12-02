@@ -1,0 +1,21 @@
+# Maven build output
+target/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Screenshots
+screenshots/
+
+test-output/
+
+test-output/
+~$*.xlsx
